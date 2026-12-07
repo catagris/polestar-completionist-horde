@@ -32,8 +32,8 @@ step Knight of Mourning
 step Inside Blackmaw Hold
   zone map 1447
   collect 249698 @37.6,38.7
-  accept 92070 item 249698
-  complete 92070 @37.6,38.7
+  accept 92070 "A Lost Memento" item 249698
+  complete 92070 "A Lost Memento" @37.6,38.7
   complete 92069 @37.6,38.7
   complete 92065 @37.6,38.7
 
@@ -55,7 +55,7 @@ step Ogtinc
   turnin 92069
 
 step Unele
-  turnin 92070
+  turnin 92070 "A Lost Memento"
 
 step Knight of Mourning
   only Paladin

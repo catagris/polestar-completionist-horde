@@ -467,7 +467,7 @@ step Argent Dawn Commission
 
 step Orthas
   zone map 1423
-  accept 84319
+  accept 84319 "Oh No Ye Don't!"
 
 step <TXT>Eastwall Capture Quest Doodad
   kill 17690 x1 quest 9665.2
@@ -529,7 +529,7 @@ step Caretaker Alen
   accept 6021
 
 step Orthas
-  turnin 84319
+  turnin 84319 "Oh No Ye Don't!"
 
 step Zaeldarr the Outcast
   collect 15785 x1 quest 6021.1

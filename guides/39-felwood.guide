@@ -146,8 +146,8 @@ step Feathers for Nafien
   turnin 8467 direct optional
 
 step Gorn One Eye
-  accept 87346
-  turnin 86798
+  accept 87346 "Chieftain Bloodmaw"
+  turnin 86798 "Timbermaw Reinforcements"
 
 step The Root of All Evil
   tip Needs Exalted standing (42000) with Timbermaw Hold; without it the quest is not offered.
@@ -185,7 +185,7 @@ step Deadwood Ritual Totem
 step Gorn One Eye
   when group 86814
   zone map 1448
-  accept 86814
+  accept 86814 "Blackmaw Counter-Offensive"
 
 step Chieftain Bloodmaw
   zone map 1448
@@ -215,7 +215,7 @@ step Beads for Salfa
   turnin 8469 direct optional
 
 step Gorn One Eye
-  turnin 87346
+  turnin 87346 "Chieftain Bloodmaw"
 
 step The Brokering of Peace
   when turnedin 8481
@@ -270,7 +270,7 @@ step Prince Halanox
 step Gatekeeper Rageroar
   when group 86814
   zone map 1447
-  turnin 86814
+  turnin 86814 "Blackmaw Counter-Offensive"
 
 step Runecloth
   when onquest 6031
@@ -620,7 +620,7 @@ step Timbermaw Reinforcements
   when onquest 86798
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1448
-  turnin 86798 optional
+  turnin 86798 "Timbermaw Reinforcements" optional
 
 step Vek'zol
   when onquest 91548

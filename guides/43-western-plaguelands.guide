@@ -15,7 +15,7 @@ step Mokvar
   only Paladin
   when complete 97412
   zone map 1454
-  turnin 97412
+  turnin 97412 "Just Compensation"
 
 step Thrall
   when onquest 4004
@@ -291,4 +291,4 @@ step Just Compensation
   when onquest 97412
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 97412 optional
+  turnin 97412 "Just Compensation" optional

@@ -310,7 +310,7 @@ step Conflict at Darkspear Islands
   tip A repeatable quest: hand it in once, with what it asks for.
   zone map 1413
   collect 274895 x1 anywhere optional
-  turnin 98892 direct optional
+  turnin 98892 "Conflict at Darkspear Islands" direct optional
 
 step Lokholar the Ice Lord
   tip A repeatable quest: hand it in once, with what it asks for.
@@ -644,7 +644,7 @@ step Conflict at Darkspear Islands
   tip A repeatable quest: hand it in once, with what it asks for.
   zone map 1413
   collect 274895 x1 anywhere optional
-  turnin 98894 direct optional
+  turnin 98894 "Conflict at Darkspear Islands" direct optional
 
 step Conquering Arathi Basin
   when available 8439

@@ -98,9 +98,9 @@ step Level 60
   level 60
 
 step Genn Fairweather
-  accept 99203 only Skyborne
-  accept 99216 only Skyborne
-  turnin 99203 only Skyborne
+  accept 99203 "Swift as the Wind" only Skyborne
+  accept 99216 "An Epic Ride" only Skyborne
+  turnin 99203 "Swift as the Wind" only Skyborne
 
 step Swift Empyrean Galestrider, Swift Stormy Galestrider and Swift Umber Galestrider
   kill 265762 x1 quest 99216.1 only Skyborne
@@ -108,7 +108,7 @@ step Swift Empyrean Galestrider, Swift Stormy Galestrider and Swift Umber Galest
   kill 265760 x1 quest 99216.3 only Skyborne
 
 step Genn Fairweather
-  turnin 99216 only Skyborne
+  turnin 99216 "An Epic Ride" only Skyborne
 
 step Cut Arathor Supply Lines
   tip The reference data does not place this quest's objective: follow the quest text.

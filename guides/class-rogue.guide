@@ -87,7 +87,7 @@ step The Manor, Ravenholdt
 
 step Dead Drop
   zone map 1411
-  accept 80455 only Rogue
+  accept 80455 "Biding Our Time" only Rogue
 
 step Therzok
   only Rogue,Orc
@@ -103,12 +103,12 @@ step To Orgrimmar!
 
 step Fahrad
   zone map 1416
-  turnin 80455 only Rogue
-  accept 80453 only Rogue
+  turnin 80455 "Biding Our Time" only Rogue
+  accept 80453 "Best Laid Plans" only Rogue
   accept 80526 only Rogue
   turnin 80526 only Rogue
-  turnin 80453 only Rogue
-  accept 80454 only Rogue
+  turnin 80453 "Best Laid Plans" only Rogue
+  accept 80454 "One Last Drop" only Rogue
   turnin 8233 only Rogue
   accept 8234 only Rogue
 
@@ -232,7 +232,7 @@ step Archmage Xylem
 
 step Dead Drop
   zone map 1421
-  turnin 80454 only Rogue
+  turnin 80454 "One Last Drop" only Rogue
 
 step Veenix
   when onquest 78261

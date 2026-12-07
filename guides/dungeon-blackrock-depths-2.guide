@@ -16,7 +16,7 @@ step Return to Mokvar
 step Mokvar
   only Paladin
   zone map 1454
-  accept 97412
+  accept 97412 "Just Compensation"
 
 step Thrall
   zone map 1454
@@ -34,7 +34,7 @@ step Thrall
 step Inside Blackrock Depths
   only Paladin
   zone map 1427
-  complete 97412 @34.8,85.3
+  complete 97412 "Just Compensation" @34.8,85.3
 
 step Inside Blackrock Depths, again
   zone map 1427

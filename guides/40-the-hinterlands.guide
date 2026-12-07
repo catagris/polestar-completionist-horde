@@ -173,135 +173,135 @@ step Level 47
   level 47
 
 step Field Captain Korlian
-  accept 82068 npc 221479
-  turnin 82068 npc 221479
+  accept 82068 "Fight the Nightmare Incursions" npc 221479
+  turnin 82068 "Fight the Nightmare Incursions" npc 221479
 
 step Hinterlands Mission XI: Starsilver Ore
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 81834
-  complete 81834 @61.4,34.4
+  accept 81834 "Hinterlands Mission XI: Starsilver Ore"
+  complete 81834 "Hinterlands Mission XI: Starsilver Ore" @61.4,34.4
 
 step Hinterlands Mission X: Star Lotus
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 81833
-  complete 81833 @61.4,34.4
+  accept 81833 "Hinterlands Mission X: Star Lotus"
+  complete 81833 "Hinterlands Mission X: Star Lotus" @61.4,34.4
 
 step Hinterlands Mission XI: Starsilver Ore
-  turnin 81834
+  turnin 81834 "Hinterlands Mission XI: Starsilver Ore"
 
 step Hinterlands Mission VI: Moonkin Intelligence
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 81820
-  complete 81820 @61.4,34.4
+  accept 81820 "Hinterlands Mission VI: Moonkin Intelligence"
+  complete 81820 "Hinterlands Mission VI: Moonkin Intelligence" @61.4,34.4
 
 step Hinterlands Mission X: Star Lotus
-  turnin 81833
+  turnin 81833 "Hinterlands Mission X: Star Lotus"
 
 step Hinterlands Mission V: Turtle Intelligence
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 81817
-  complete 81817 @61.4,34.4
+  accept 81817 "Hinterlands Mission V: Turtle Intelligence"
+  complete 81817 "Hinterlands Mission V: Turtle Intelligence" @61.4,34.4
 
 step Hinterlands Mission VI: Moonkin Intelligence
-  turnin 81820
+  turnin 81820 "Hinterlands Mission VI: Moonkin Intelligence"
 
 step Hinterlands Mission IV: Dragon Intelligence
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 81789
-  complete 81789 @61.4,34.4
+  accept 81789 "Hinterlands Mission IV: Dragon Intelligence"
+  complete 81789 "Hinterlands Mission IV: Dragon Intelligence" @61.4,34.4
 
 step Hinterlands Mission V: Turtle Intelligence
-  turnin 81817
+  turnin 81817 "Hinterlands Mission V: Turtle Intelligence"
 
 step Field Captain Korlian
-  accept 81852
-  turnin 81852
+  accept 81852 "Hinterlands Mission XVIII: Rescue Veanna Cloudsleeper"
+  turnin 81852 "Hinterlands Mission XVIII: Rescue Veanna Cloudsleeper"
 
 step Hinterlands Mission IV: Dragon Intelligence
-  turnin 81789
+  turnin 81789 "Hinterlands Mission IV: Dragon Intelligence"
 
 step Field Captain Korlian
-  accept 81851
-  turnin 81851
+  accept 81851 "Hinterlands Mission XVII: Rescue Serlina Starbright"
+  turnin 81851 "Hinterlands Mission XVII: Rescue Serlina Starbright"
 
 step Field Captain Korlian
-  accept 81850
-  turnin 81850
+  accept 81850 "Hinterlands Mission XVI: Rescue Elianar Shadowdrinker"
+  turnin 81850 "Hinterlands Mission XVI: Rescue Elianar Shadowdrinker"
 
 step Field Captain Korlian
   when group 81788
   zone map 1425
-  accept 81788
+  accept 81788 "Hinterlands Mission III: Defeat Dragonkin"
 
 step Field Captain Korlian
   zone map 1425
-  accept 81835
+  accept 81835 "Hinterlands Mission XII: Starshells"
 
 step Field Captain Korlian
   when group 81837
   zone map 1425
-  accept 81837
+  accept 81837 "Hinterlands Mission XIII: Defeat Florius"
 
 step Field Captain Korlian
   zone map 1425
-  accept 81838
+  accept 81838 "Hinterlands Mission XIV: Defeat Doomkin"
 
 step Field Captain Korlian
   when group 81839
   zone map 1425
-  accept 81839
+  accept 81839 "Hinterlands Mission XV: Defeat Ghamoo-Raja"
 
 step Fallen Moonkin, Humming Box and Doomkin
   zone map 1425
   kill 221333 x1 quest 81838.1
 
 step Field Captain Korlian
-  turnin 81838
+  turnin 81838 "Hinterlands Mission XIV: Defeat Doomkin"
 
 step Dreamwater Vicejaw
   collect 219487 x1 quest 81835.1
 
 step Field Captain Korlian
-  turnin 81835
+  turnin 81835 "Hinterlands Mission XII: Starshells"
 
 step Field Captain Korlian
-  accept 81832
+  accept 81832 "Hinterlands Mission IX: Recover Dreampearl"
 
 step Dreampearl and Ghamoo-Raja
   collect 219491 x1 quest 81832.1
 
 step Field Captain Korlian
-  turnin 81832
+  turnin 81832 "Hinterlands Mission IX: Recover Dreampearl"
 
 step Field Captain Korlian
-  accept 81830
+  accept 81830 "Hinterlands Mission VIII: Recover Elunar Relic"
 
 step Fallen Moonkin, Humming Box and Doomkin
   collect 219490 x1 quest 81830.1
 
 step Field Captain Korlian
-  turnin 81830
+  turnin 81830 "Hinterlands Mission VIII: Recover Elunar Relic"
 
 step Field Captain Korlian
-  accept 81826
+  accept 81826 "Hinterlands Mission VII: Recover Star-Touched Dragonegg"
 
 step Star-Touched Dragon Egg and Florius
   collect 219488 x1 quest 81826.1
 
 step Field Captain Korlian
-  turnin 81826
+  turnin 81826 "Hinterlands Mission VII: Recover Star-Touched Dragonegg"
 
 step Field Captain Korlian
-  accept 81787
+  accept 81787 "Hinterlands Mission II: Defeat Giant Turtles"
 
 step Dreamwater Vicejaw
   kill 221328 x1 quest 81787.1
 
 step Field Captain Korlian
-  turnin 81787
+  turnin 81787 "Hinterlands Mission II: Defeat Giant Turtles"
 
 step Field Captain Korlian
-  accept 81786
+  accept 81786 "Hinterlands Mission I: Defeat Moonkin"
 
 step Fallen Moonkin, Humming Box and Doomkin
   kill 221330 x1 quest 81786.1
@@ -315,7 +315,7 @@ step Wrath Whelp and Wyrmkin Starhunter
 step Field Captain Korlian
   when group 81788
   zone map 1425
-  turnin 81788
+  turnin 81788 "Hinterlands Mission III: Defeat Dragonkin"
 
 step Star-Touched Dragon Egg and Florius
   when group 81837
@@ -325,7 +325,7 @@ step Star-Touched Dragon Egg and Florius
 step Field Captain Korlian
   when group 81837
   zone map 1425
-  turnin 81837
+  turnin 81837 "Hinterlands Mission XIII: Defeat Florius"
 
 step Dreampearl and Ghamoo-Raja
   when group 81839
@@ -335,11 +335,11 @@ step Dreampearl and Ghamoo-Raja
 step Field Captain Korlian
   when group 81839
   zone map 1425
-  turnin 81839
+  turnin 81839 "Hinterlands Mission XV: Defeat Ghamoo-Raja"
 
 step Field Captain Korlian
   zone map 1425
-  turnin 81786
+  turnin 81786 "Hinterlands Mission I: Defeat Moonkin"
 
 step Book
   collect 220350 x1 quest 81954.1

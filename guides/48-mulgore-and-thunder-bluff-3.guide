@@ -114,7 +114,7 @@ step Level 60
 
 step Kar Stormsinger
   sethome "Bloodhoof Village"
-  accept 99202 only Tauren
+  accept 99202 "Swift as the Wind" only Tauren
 
 step New Kodo - Green
   tip A repeatable quest: hand it in once, with what it asks for.
@@ -131,10 +131,10 @@ step New Kodo - Teal
   turnin 7662 direct optional
 
 step Harb Clawhoof
-  turnin 99202 only Tauren
+  turnin 99202 "Swift as the Wind" only Tauren
 
 step Harb Clawhoof
-  accept 99217 only Tauren
+  accept 99217 "An Epic Ride" only Tauren
 
 step Great Gray Kodo, Great Brown Kodo and Great White Kodo
   kill 276877 x1 quest 99217.1 only Tauren
@@ -142,7 +142,7 @@ step Great Gray Kodo, Great Brown Kodo and Great White Kodo
   kill 276879 x1 quest 99217.3 only Tauren
 
 step Harb Clawhoof
-  turnin 99217 only Tauren
+  turnin 99217 "An Epic Ride" only Tauren
 
 step The Stone Watcher
   tip The reference data does not place this quest's objective: follow the quest text.

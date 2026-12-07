@@ -31,70 +31,70 @@ step Return to Mokvar
 step Just Compensation
   only Druid
   zone map 1454
-  accept 84171
+  accept 84171 "Just Compensation"
 
 step Just Compensation
   only Druid
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84171 @34.96,38.26
+  complete 84171 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Druid
   zone map 1454
-  turnin 84171
+  turnin 84171 "Just Compensation"
 
 step Just Compensation
   only Hunter
   zone map 1454
-  accept 84172
+  accept 84172 "Just Compensation"
 
 step Just Compensation
   only Hunter
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84172 @34.96,38.26
+  complete 84172 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Hunter
   zone map 1454
-  turnin 84172
+  turnin 84172 "Just Compensation"
 
 step Just Compensation
   only Mage
   zone map 1454
-  accept 84173
+  accept 84173 "Just Compensation"
 
 step Just Compensation
   only Mage
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84173 @34.96,38.26
+  complete 84173 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Mage
   zone map 1454
-  turnin 84173
+  turnin 84173 "Just Compensation"
 
 step Mokvar
   only Priest
   zone map 1454
-  accept 84174
+  accept 84174 "Just Compensation"
 
 step Mokvar
   only Warlock
   zone map 1454
-  accept 84177
+  accept 84177 "Just Compensation"
 
 step Mokvar
   only Warrior
   zone map 1454
-  accept 84178
+  accept 84178 "Just Compensation"
 
 step Mokvar
   only Paladin
   zone map 1454
-  accept 97412
+  accept 97412 "Just Compensation"
 
 step Mokvar
   only Hunter
@@ -104,18 +104,18 @@ step Mokvar
 step Just Compensation
   only Rogue
   zone map 1454
-  accept 84175
+  accept 84175 "Just Compensation"
 
 step Just Compensation
   only Rogue
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84175 @34.96,38.26
+  complete 84175 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Rogue
   zone map 1454
-  turnin 84175
+  turnin 84175 "Just Compensation"
 
 step Mokvar
   only Priest
@@ -125,19 +125,19 @@ step Mokvar
 step Inside Stratholme
   only Priest
   zone map 1423
-  complete 84174 @26.3,18.3
+  complete 84174 "Just Compensation" @26.3,18.3
 
 step Inside Stratholme
   only Warlock
   zone map 1423
-  complete 84177 @26.3,18.3
+  complete 84177 "Just Compensation" @26.3,18.3
 
 step Inside Stratholme
   only Warrior
   zone map 1423
-  complete 84178 @26.3,18.3
+  complete 84178 "Just Compensation" @26.3,18.3
 
 step Inside Stratholme
   only Paladin
   zone map 1423
-  complete 97412 @26.3,18.3
+  complete 97412 "Just Compensation" @26.3,18.3

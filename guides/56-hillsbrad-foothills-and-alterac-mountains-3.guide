@@ -66,8 +66,8 @@ step Apothecary Lydon
   accept 2938
 
 step Fahrad
-  accept 98529
-  turnin 98529
+  accept 98529 "Junkboxes Needed"
+  turnin 98529 "Junkboxes Needed"
 
 step Junkboxes Needed
   tip A repeatable quest: hand it in once, with what it asks for.

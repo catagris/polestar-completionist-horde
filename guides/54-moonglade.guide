@@ -14,7 +14,7 @@ step Mokvar
   only Warlock
   when complete 84177
   zone map 1454
-  turnin 84177
+  turnin 84177 "Just Compensation"
 
 step Arch Druid Hamuul Runetotem
   zone map 1456

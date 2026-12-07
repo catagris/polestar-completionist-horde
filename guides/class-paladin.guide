@@ -59,7 +59,7 @@ step Breton Samuels
   accept 91858 only Undead
 
 step Danitha Morr
-  accept 97184 only Paladin
+  accept 97184 "The Divination Scryer" only Paladin
 
 step Doomguard Commander
   zone map 1419
@@ -75,7 +75,7 @@ step Rich Thorium Vein
 
 step Nathanos Blightcaller
   zone map 1423
-  accept 97186 only Paladin
+  accept 97186 "Manna-Enriched Horse Feed" only Paladin
 
 step Buy Enriched Manna Biscuit
   tip Sold in 3 places: the arrow leads to the nearest vendor.
@@ -151,27 +151,27 @@ step Collection of Goods
 step Ott's Finest Work
   only Paladin
   zone map 1416
-  accept 97180 optional
+  accept 97180 "Ott's Finest Work" optional
 
 step Nathanos Blightcaller
   zone map 1423
-  turnin 97186 only Paladin
+  turnin 97186 "Manna-Enriched Horse Feed" only Paladin
 
 step Danitha Morr
   zone map 1420
   turnin 94435 only Undead
   turnin 97022 only Undead
   turnin 97177 only Paladin
-  turnin 97184 only Paladin
+  turnin 97184 "The Divination Scryer" only Paladin
   accept 94436 only Undead
   accept 94971 only Undead,Tauren
-  accept 97176 only Paladin
+  accept 97176 "Exorcising Terrordale" only Paladin
   turnin 94971 only Undead,Tauren
 
 step Ott's Finest Work
   only Paladin
   zone map 1420
-  turnin 97180 optional
+  turnin 97180 "Ott's Finest Work" optional
 
 step Deathguard Billmuth
   zone map 1420
@@ -202,7 +202,7 @@ step Scarlet Zealot
 
 step Danitha Morr
   zone map 1420
-  turnin 97176 only Paladin
+  turnin 97176 "Exorcising Terrordale" only Paladin
   turnin 94440 only Paladin
   accept 94441 only Undead
   turnin 94441 only Undead
@@ -249,12 +249,12 @@ step Making Repairs
 step Blessed Arcanite Barding
   only Paladin
   zone map 1420
-  accept 97183 @69.9,74 map 1422 optional
+  accept 97183 "Blessed Arcanite Barding" @69.9,74 map 1422 optional
 
 step Blessed Arcanite Barding
   only Paladin
   zone map 1420
-  turnin 97183 optional
+  turnin 97183 "Blessed Arcanite Barding" optional
 
 # Written in: quests the drafter could not route. Each is taken once what it follows is handed in.
 

@@ -145,25 +145,25 @@ step Anthion's Parting Words
   only Shaman
   when turnedin 9015
   zone map 1423
-  accept 84192 optional
+  accept 84192 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Priest
   when turnedin 9015
   zone map 1423
-  accept 84190 optional
+  accept 84190 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Hunter
   when turnedin 9015
   zone map 1423
-  accept 84188 optional
+  accept 84188 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Druid
   when turnedin 9015
   zone map 1423
-  accept 84187 optional
+  accept 84187 "Anthion's Parting Words" optional
 
 step The Lost Tablets of Mosh'aru
   zone map 1446
@@ -174,28 +174,28 @@ step Anthion's Parting Words
   when onquest 84192
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1423
-  complete 84192 @26.1,11.3 optional
+  complete 84192 "Anthion's Parting Words" @26.1,11.3 optional
 
 step Anthion's Parting Words
   only Priest
   when onquest 84190
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1423
-  complete 84190 @26.1,11.3 optional
+  complete 84190 "Anthion's Parting Words" @26.1,11.3 optional
 
 step Anthion's Parting Words
   only Hunter
   when onquest 84188
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1423
-  complete 84188 @26.1,11.3 optional
+  complete 84188 "Anthion's Parting Words" @26.1,11.3 optional
 
 step Anthion's Parting Words
   only Druid
   when onquest 84187
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1423
-  complete 84187 @26.1,11.3 optional
+  complete 84187 "Anthion's Parting Words" @26.1,11.3 optional
 
 step Pip Quickwit
   zone map 1427
