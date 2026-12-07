@@ -359,7 +359,7 @@ step Grark Lorkrub
 
 step Ever After
   tip The reference data has no giver for this quest: it is handed in here once the game offers it.
-  turnin 82062 direct @35.8,19.8 map 1428
+  turnin 82062 "Ever After" direct @35.8,19.8 map 1428
 
 step Inside Blackrock Depths, again
   zone map 1427

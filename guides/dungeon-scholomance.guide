@@ -18,19 +18,19 @@ step Saving the Best for Last
   only Warrior
   when turnedin 8998
   zone map 1454
-  accept 84210 optional
+  accept 84210 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Shaman
   when turnedin 8998
   zone map 1454
-  accept 84208 optional
+  accept 84208 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Druid
   when turnedin 8998
   zone map 1454
-  accept 84203 optional
+  accept 84203 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Mage
@@ -105,39 +105,39 @@ step Saving the Best for Last
   when onquest 84210
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84210 @35.0,38.3 optional
+  complete 84210 "Saving the Best for Last" @35.0,38.3 optional
 
 step Saving the Best for Last
   only Warrior
   when onquest 84210
   zone map 1454
-  turnin 84210 optional
+  turnin 84210 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Shaman
   when onquest 84208
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84208 @35.0,38.3 optional
+  complete 84208 "Saving the Best for Last" @35.0,38.3 optional
 
 step Saving the Best for Last
   only Shaman
   when onquest 84208
   zone map 1454
-  turnin 84208 optional
+  turnin 84208 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Druid
   when onquest 84203
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84203 @35.0,38.3 optional
+  complete 84203 "Saving the Best for Last" @35.0,38.3 optional
 
 step Saving the Best for Last
   only Druid
   when onquest 84203
   zone map 1454
-  turnin 84203 optional
+  turnin 84203 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Mage
@@ -613,40 +613,40 @@ step Anthion's Parting Words
   only Warlock
   when turnedin 9015
   zone map 1423
-  accept 84193 optional
+  accept 84193 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Rogue
   when turnedin 9015
   zone map 1423
-  accept 84191 optional
+  accept 84191 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Mage
   when turnedin 9015
   zone map 1423
-  accept 84189 optional
+  accept 84189 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Warlock
   when onquest 84193
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1423
-  complete 84193 @26.1,11.3 optional
+  complete 84193 "Anthion's Parting Words" @26.1,11.3 optional
 
 step Anthion's Parting Words
   only Rogue
   when onquest 84191
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1423
-  complete 84191 @26.1,11.3 optional
+  complete 84191 "Anthion's Parting Words" @26.1,11.3 optional
 
 step Anthion's Parting Words
   only Mage
   when onquest 84189
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1423
-  complete 84189 @26.1,11.3 optional
+  complete 84189 "Anthion's Parting Words" @26.1,11.3 optional
 
 step Eva Sarkhoff
   when turnedin 5515

@@ -20,8 +20,8 @@ step Tran'rek
   zone map 1446
   sethome "Gadgetzan"
   accept 4504
-  accept 96913
-  turnin 96913
+  accept 96913 "Field of Honor: Week 2"
+  turnin 96913 "Field of Honor: Week 2"
   accept 2741
 
 step Craftsman's Writ: White Bandit Mask
@@ -223,8 +223,8 @@ step Level 60
   level 60
 
 step Wizzik Dustfizz
-  accept 96914
-  turnin 96914
+  accept 96914 "Field of Honor: Week 3"
+  turnin 96914 "Field of Honor: Week 3"
 
 step Imperial Plate Shoulders
   when skill Blacksmithing 1
@@ -296,7 +296,7 @@ step Craftsman's Writ: Big Voodoo Robe
   turnin 94301 direct optional
 
 step Sebastian Jurgens
-  accept 84138
+  accept 84138 "Frosty Favors"
 
 step Irontree Stomper
   zone map 1448
@@ -322,10 +322,10 @@ step The Path of the Conqueror
 
 step Half-Buried Mech
   zone map 1446
-  accept 84137 object 456682
+  accept 84137 "Mechanical Romance" object 456682
 
 step Sebastian Jurgens
-  turnin 84137
+  turnin 84137 "Mechanical Romance"
 
 step The Path of the Invoker
   when available 8758
@@ -508,7 +508,7 @@ step Linken
 
 step Nami
   zone map 1452
-  turnin 84138
+  turnin 84138 "Frosty Favors"
 
 step Snakestone of the Shadow Huntress
   tip For Blackrock Spire: taken here because the route passes its giver. Leave it if you will not run the dungeon.

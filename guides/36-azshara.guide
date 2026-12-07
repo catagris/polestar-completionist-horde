@@ -160,7 +160,7 @@ step Archmage Xylem
   zone map 1447
   turnin 3561
   accept 3565
-  accept 90789
+  accept 90789 "Scalebeard"
 
 step Craftsman's Writ: Masterwork Target Dummy
   tip A repeatable quest: hand it in once, with what it asks for.
@@ -184,14 +184,14 @@ step Kim'jael's Equipment
   collect 10718 x1 quest 3601.4
 
 step Graal
-  accept 86796
+  accept 86796 "Later, Satyr"
 
 step Warlord Krellian
   collect 23250 x1 quest 90789.1
 
 step Ekkal
   accept 86746
-  accept 86752
+  accept 86752 "Report to Rageroar"
 
 step Claws That Rend, Tusks that Gore
   tip For Blackmaw Hold: taken here because the route passes its giver. Leave it if you will not run the dungeon.
@@ -201,9 +201,9 @@ step Legashi Hellcaller
   kill 6202 x5 quest 86746.3
 
 step Legashi Cauldron
-  accept 86925
-  accept 86926
-  accept 86927
+  accept 86925 "Toil and Trouble"
+  accept 86926 "Felfire Burn, Cauldron Bubble"
+  accept 86927 "Running Firewater"
 
 step Satyrweed Bramble
   collect 235470 x5 quest 86926.1
@@ -215,10 +215,10 @@ step Legashi Satyr, Legashi Rogue and Fel Mote
   collect 235471 x1 quest 86926.2
 
 step Korsa
-  turnin 86796
-  accept 86777
-  accept 86792
-  accept 86797
+  turnin 86796 "Later, Satyr"
+  accept 86777 "Master Feardred"
+  accept 86792 "Thinning Their Forces"
+  accept 86797 "Return to Rageroar"
 
 step Legashi Blackguard
   kill 236876 x2 quest 86792.3
@@ -231,12 +231,12 @@ step Master Feardred
   collect 235334 x1 quest 86777.1
 
 step Korsa
-  turnin 86777
-  turnin 86792
+  turnin 86777 "Master Feardred"
+  turnin 86792 "Thinning Their Forces"
 
 step Legashi Cauldron
-  turnin 86925
-  turnin 86926
+  turnin 86925 "Toil and Trouble"
+  turnin 86926 "Felfire Burn, Cauldron Bubble"
 
 step Kim'jael
   turnin 3601
@@ -271,13 +271,13 @@ step Kim'jael
   turnin 5534
 
 step Furze
-  accept 86799
+  accept 86799 "Encroaching Corruption"
 
 step Gatekeeper Rageroar
-  turnin 86752
-  turnin 86797
-  accept 86791
-  accept 86798
+  turnin 86752 "Report to Rageroar"
+  turnin 86797 "Return to Rageroar"
+  accept 86791 "Missing Blackmaw Scouts"
+  accept 86798 "Timbermaw Reinforcements"
 
 step Blackmaw Reclamation
   tip For Blackmaw Hold: taken here because the route passes its giver. Leave it if you will not run the dungeon.
@@ -289,25 +289,25 @@ step The Twin Bears
   complete 92066 @41.3,20.1
 
 step Elder Bramblesnap
-  turnin 86799
-  turnin 86927
-  accept 86804
-  accept 86812
-  accept 86813
-  turnin 86812
-  turnin 86813
+  turnin 86799 "Encroaching Corruption"
+  turnin 86927 "Running Firewater"
+  accept 86804 "An Unlikely Source"
+  accept 86812 "Transmuted Tincture"
+  accept 86813 "Potential Panacea"
+  turnin 86812 "Transmuted Tincture"
+  turnin 86813 "Potential Panacea"
 
 step The Twin Bears
   turnin 92066
 
 step Legashi Cauldron
-  turnin 86804
+  turnin 86804 "An Unlikely Source"
 
 step Korsa
-  turnin 86791
+  turnin 86791 "Missing Blackmaw Scouts"
 
 step Archmage Xylem
-  turnin 90789
+  turnin 90789 "Scalebeard"
 
 step Maerion Thaelemaches
   zone map 2482

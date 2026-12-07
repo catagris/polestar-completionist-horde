@@ -206,10 +206,10 @@ step Level 58
   level 58
 
 step Nami
-  accept 84212
+  accept 84212 "Bookin' it Back"
 
 step Nami
-  accept 84146
+  accept 84146 "Red Bag Blues"
 
 step Kaylaena Springwhisper
   complete 92009 @60.4,62.2 map 2482
@@ -487,14 +487,14 @@ step Gaeriyan
   turnin 3912
 
 step Sebastian Jurgens
-  turnin 84212
+  turnin 84212 "Bookin' it Back"
 
 step Tinkee Steamboil
   zone map 1428
   turnin 4810
 
 step Red Bag
-  turnin 84146 object 457056
+  turnin 84146 "Red Bag Blues" object 457056
 
 step Argent Officer Garush
   zone map 1420

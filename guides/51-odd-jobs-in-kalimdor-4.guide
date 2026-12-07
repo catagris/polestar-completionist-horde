@@ -114,8 +114,8 @@ step Clear the Forest!
 step Brawl at the Maul
   tip The reference data has no giver for this quest: it is handed in here once the game offers it.
   zone map 1444
-  turnin 97270 direct @62,30.1 map 1444
+  turnin 97270 "Brawl at the Maul" direct @62,30.1 map 1444
 
 step Brawl at the Maul
   tip The reference data has no giver for this quest: it is handed in here once the game offers it.
-  turnin 99233 direct @62,30.1 map 1444
+  turnin 99233 "Brawl at the Maul" direct @62,30.1 map 1444

@@ -13,25 +13,25 @@ step Anthion's Parting Words
   only Shaman
   when onquest 84192
   zone map 1454
-  turnin 84192 optional
+  turnin 84192 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Priest
   when onquest 84190
   zone map 1454
-  turnin 84190 optional
+  turnin 84190 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Hunter
   when onquest 84188
   zone map 1454
-  turnin 84188 optional
+  turnin 84188 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Druid
   when onquest 84187
   zone map 1454
-  turnin 84187 optional
+  turnin 84187 "Anthion's Parting Words" optional
 
 step Bodley's Unfortunate Fate
   zone map 1454
@@ -54,33 +54,33 @@ step Return to Mokvar
 step Just Compensation
   only Druid
   zone map 1454
-  accept 84171
+  accept 84171 "Just Compensation"
 
 step Just Compensation
   only Druid
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84171 @34.96,38.26
+  complete 84171 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Druid
   zone map 1454
-  turnin 84171
+  turnin 84171 "Just Compensation"
 
 step Mokvar
   only Hunter
   zone map 1454
-  accept 84172
+  accept 84172 "Just Compensation"
 
 step Mokvar
   only Shaman
   zone map 1454
-  accept 84176
+  accept 84176 "Just Compensation"
 
 step Mokvar
   only Warrior
   zone map 1454
-  accept 84178
+  accept 84178 "Just Compensation"
 
 step Mokvar
   only Mage
@@ -90,28 +90,28 @@ step Mokvar
 step Just Compensation
   only Mage
   zone map 1454
-  accept 84173
+  accept 84173 "Just Compensation"
 
 step Just Compensation
   only Mage
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84173 @34.96,38.26
+  complete 84173 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Mage
   zone map 1454
-  turnin 84173
+  turnin 84173 "Just Compensation"
 
 step Mokvar
   only Priest
   zone map 1454
-  accept 84174
+  accept 84174 "Just Compensation"
 
 step Mokvar
   only Rogue
   zone map 1454
-  accept 84175
+  accept 84175 "Just Compensation"
 
 step Back to the Beginning
   when onquest 8998
@@ -121,27 +121,27 @@ step Back to the Beginning
 step Inside Blackrock Spire
   only Hunter
   zone map 1427
-  complete 84172 @34.8,85.3
+  complete 84172 "Just Compensation" @34.8,85.3
 
 step Inside Blackrock Spire
   only Shaman
   zone map 1427
-  complete 84176 @34.8,85.3
+  complete 84176 "Just Compensation" @34.8,85.3
 
 step Inside Blackrock Spire
   only Warrior
   zone map 1427
-  complete 84178 @34.8,85.3
+  complete 84178 "Just Compensation" @34.8,85.3
 
 step Inside Blackrock Spire
   only Priest
   zone map 1427
-  complete 84174 @34.8,85.3
+  complete 84174 "Just Compensation" @34.8,85.3
 
 step Inside Blackrock Spire
   only Rogue
   zone map 1427
-  complete 84175 @34.8,85.3
+  complete 84175 "Just Compensation" @34.8,85.3
 
 step Bodley's Unfortunate Fate
   when onquest 9032
@@ -151,27 +151,27 @@ step Bodley's Unfortunate Fate
 step Mokvar
   only Hunter
   zone map 1454
-  turnin 84172
+  turnin 84172 "Just Compensation"
 
 step Mokvar
   only Shaman
   zone map 1454
-  turnin 84176
+  turnin 84176 "Just Compensation"
 
 step Mokvar
   only Warrior
   zone map 1454
-  turnin 84178
+  turnin 84178 "Just Compensation"
 
 step Mokvar
   only Priest
   zone map 1454
-  turnin 84174
+  turnin 84174 "Just Compensation"
 
 step Mokvar
   only Rogue
   zone map 1454
-  turnin 84175
+  turnin 84175 "Just Compensation"
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
@@ -185,22 +185,22 @@ step Anthion's Parting Words
   when onquest 84187
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 84187 optional
+  turnin 84187 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   when onquest 84188
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 84188 optional
+  turnin 84188 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   when onquest 84190
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 84190 optional
+  turnin 84190 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   when onquest 84192
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 84192 optional
+  turnin 84192 "Anthion's Parting Words" optional

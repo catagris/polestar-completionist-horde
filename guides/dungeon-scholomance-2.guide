@@ -31,110 +31,110 @@ step Return to Mokvar
 step Just Compensation
   only Druid
   zone map 1454
-  accept 84171
+  accept 84171 "Just Compensation"
 
 step Just Compensation
   only Druid
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84171 @34.96,38.26
+  complete 84171 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Druid
   zone map 1454
-  turnin 84171
+  turnin 84171 "Just Compensation"
 
 step Just Compensation
   only Hunter
   zone map 1454
-  accept 84172
+  accept 84172 "Just Compensation"
 
 step Just Compensation
   only Hunter
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84172 @34.96,38.26
+  complete 84172 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Hunter
   zone map 1454
-  turnin 84172
+  turnin 84172 "Just Compensation"
 
 step Just Compensation
   only Mage
   zone map 1454
-  accept 84173
+  accept 84173 "Just Compensation"
 
 step Just Compensation
   only Mage
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84173 @34.96,38.26
+  complete 84173 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Mage
   zone map 1454
-  turnin 84173
+  turnin 84173 "Just Compensation"
 
 step Just Compensation
   only Priest
   zone map 1454
-  accept 84174
+  accept 84174 "Just Compensation"
 
 step Just Compensation
   only Priest
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84174 @34.96,38.26
+  complete 84174 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Priest
   zone map 1454
-  turnin 84174
+  turnin 84174 "Just Compensation"
 
 step Just Compensation
   only Rogue
   zone map 1454
-  accept 84175
+  accept 84175 "Just Compensation"
 
 step Just Compensation
   only Rogue
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1454
-  complete 84175 @34.96,38.26
+  complete 84175 "Just Compensation" @34.96,38.26
 
 step Just Compensation
   only Rogue
   zone map 1454
-  turnin 84175
+  turnin 84175 "Just Compensation"
 
 step Mokvar
   only Warlock
   zone map 1454
-  accept 84177
+  accept 84177 "Just Compensation"
 
 step Anthion's Parting Words
   only Warlock
   when onquest 84193
   zone map 1454
-  turnin 84193 optional
+  turnin 84193 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Rogue
   when onquest 84191
   zone map 1454
-  turnin 84191 optional
+  turnin 84191 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Mage
   when onquest 84189
   zone map 1454
-  turnin 84189 optional
+  turnin 84189 "Anthion's Parting Words" optional
 
 step Inside Scholomance
   only Warlock
   zone map 1422
-  complete 84177 @69.9,74
+  complete 84177 "Just Compensation" @69.9,74
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
@@ -142,16 +142,16 @@ step Anthion's Parting Words
   when onquest 84189
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 84189 optional
+  turnin 84189 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   when onquest 84191
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 84191 optional
+  turnin 84191 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   when onquest 84193
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 84193 optional
+  turnin 84193 "Anthion's Parting Words" optional

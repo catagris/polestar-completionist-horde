@@ -58,11 +58,11 @@ step Level 40
 
 step The Art of the Armorsmith
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 85712
-  complete 85712 @79.8,24.1
+  accept 85712 "The Art of the Armorsmith"
+  complete 85712 "The Art of the Armorsmith" @79.8,24.1
 
 step The Art of the Armorsmith
-  turnin 85712
+  turnin 85712 "The Art of the Armorsmith"
 
 step The Way of the Weaponsmith
   when skill Blacksmithing 1

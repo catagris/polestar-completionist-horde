@@ -46,7 +46,7 @@ step Karus
   turnin 4511
 
 step Kildar
-  accept 99204 only Orc
+  accept 99204 "Swift as the Wind" only Orc
 
 step The New Frontier
   when available 1018
@@ -66,10 +66,10 @@ step Wolf Swapping - Arctic Wolf
   turnin 7660 direct optional
 
 step Ogunaro Wolfrunner
-  turnin 99204 only Orc
+  turnin 99204 "Swift as the Wind" only Orc
 
 step Ogunaro Wolfrunner
-  accept 99215 only Orc
+  accept 99215 "An Epic Ride" only Orc
 
 step Swift Brown Wolf, Swift Gray Wolf and Swift Timber Wolf
   kill 276833 x1 quest 99215.1 only Orc
@@ -77,7 +77,7 @@ step Swift Brown Wolf, Swift Gray Wolf and Swift Timber Wolf
   kill 276832 x1 quest 99215.3 only Orc
 
 step Ogunaro Wolfrunner
-  turnin 99215 only Orc
+  turnin 99215 "An Epic Ride" only Orc
 
 step Sagorne Creststrider
   accept 8259

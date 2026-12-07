@@ -446,14 +446,14 @@ step Shore Strider
   collect 14048 x6 quest 95769.1
 
 step Fennar Mossmane
-  accept 95273
-  turnin 95273
-  accept 93832
+  accept 95273 "Water of Hyjal"
+  turnin 95273 "Water of Hyjal"
+  accept 93832 "Shatter the Stonewatchers"
   accept 94504
-  accept 95107
+  accept 95107 "Deeproar Down"
   turnin 94504
-  accept 95108
-  turnin 95108
+  accept 95108 "Mystic Mix"
+  turnin 95108 "Mystic Mix"
 
 step Zet'gan
   turnin 92592
@@ -530,27 +530,27 @@ step Curious Crow
 
 step Fennar Mossmane
   zone map 1444
-  accept 93828
-  turnin 93828
+  accept 93828 "Herbs of the Hollow"
+  turnin 93828 "Herbs of the Hollow"
 
 step Dala Fairmaw
-  accept 93834
+  accept 93834 "Burrow Beetles"
 
 step Water of Hyjal
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 2482
-  accept 93830
-  complete 93830 @20.2,78.0
+  accept 93830 "Water of Hyjal"
+  complete 93830 "Water of Hyjal" @20.2,78.0
 
 step Water of Hyjal
   zone map 1444
-  turnin 93830
+  turnin 93830 "Water of Hyjal"
 
 step Burrow Beetle
   collect 262803 x10 quest 93834.1
 
 step Dala Fairmaw
-  turnin 93834
+  turnin 93834 "Burrow Beetles"
 
 step Bone Pile
   turnin 96435
@@ -590,8 +590,8 @@ step Beads for Brerufa
 
 step Elder Mistpaw
   zone map 2482
-  turnin 93832
-  turnin 95107
+  turnin 93832 "Shatter the Stonewatchers"
+  turnin 95107 "Deeproar Down"
   turnin 92111
   accept 93831
 
@@ -659,18 +659,18 @@ step Thobon Sapclaw
 
 step Elder Pinespeaker
   zone map 1444
-  accept 96666
-  turnin 96666
+  accept 96666 "Burrow Bonding"
+  turnin 96666 "Burrow Bonding"
 
 step Elder Pinespeaker
-  accept 93833
+  accept 93833 "Wicked Wisdom"
 
 step Intact Owl Body
   zone map 2482
   collect 262816 x5 quest 93833.1
 
 step Elder Pinespeaker
-  turnin 93833
+  turnin 93833 "Wicked Wisdom"
 
 step Eluneth
   accept 90865

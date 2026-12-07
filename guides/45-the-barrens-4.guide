@@ -219,7 +219,7 @@ step A Sealed Crate
 
 step A Sealed Crate
   tip A repeatable quest: hand it in once, with what it asks for.
-  turnin 91903 direct optional
+  turnin 91903 "A Sealed Crate" direct optional
 
 step A Sealed Crate
   tip A repeatable quest: hand it in once, with what it asks for.

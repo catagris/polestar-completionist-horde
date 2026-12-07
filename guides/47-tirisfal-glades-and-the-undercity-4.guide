@@ -55,25 +55,25 @@ step Mokvar
   only Priest
   when complete 84174
   zone map 1454
-  turnin 84174
+  turnin 84174 "Just Compensation"
 
 step Mokvar
   only Warlock
   when complete 84177
   zone map 1454
-  turnin 84177
+  turnin 84177 "Just Compensation"
 
 step Mokvar
   only Warrior
   when complete 84178
   zone map 1454
-  turnin 84178
+  turnin 84178 "Just Compensation"
 
 step Mokvar
   only Paladin
   when complete 97412
   zone map 1454
-  turnin 97412
+  turnin 97412 "Just Compensation"
 
 step Crimson Courier
   when group 6145
@@ -153,7 +153,7 @@ step Zachariah Post
   turnin 99208 only Undead
 
 step Zachariah Post
-  accept 99211 only Undead
+  accept 99211 "An Epic Ride" only Undead
 
 step Ochre Skeletal Warhorse, Purple Skeletal Warhorse and Green Skeletal Warhorse
   kill 276793 x1 quest 99211.1 only Undead
@@ -161,10 +161,10 @@ step Ochre Skeletal Warhorse, Purple Skeletal Warhorse and Green Skeletal Warhor
   kill 276796 x1 quest 99211.3 only Undead
 
 step Zachariah Post
-  turnin 99211 only Undead
+  turnin 99211 "An Epic Ride" only Undead
 
 step Danitha Morr
-  accept 97178
+  accept 97178 "Ott of Tarren Mill"
 
 step Knight of Mourning
   accept 93030
@@ -208,7 +208,7 @@ step Chromatic Mantle of the Dawn
 
 step Ott
   zone map 1416
-  turnin 97178
+  turnin 97178 "Ott of Tarren Mill"
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
@@ -222,16 +222,16 @@ step Just Compensation
   when onquest 84174
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 84174 optional
+  turnin 84174 "Just Compensation" optional
 
 step Just Compensation
   when onquest 84177
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 84177 optional
+  turnin 84177 "Just Compensation" optional
 
 step Just Compensation
   when onquest 84178
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1454
-  turnin 84178 optional
+  turnin 84178 "Just Compensation" optional

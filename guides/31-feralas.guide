@@ -46,8 +46,8 @@ step Witch Doctor Uzer'i
   zone map 1444
   accept 3121
   accept 2822
-  accept 82656
-  turnin 82656
+  accept 82656 "Wild Leather Vest"
+  turnin 82656 "Wild Leather Vest"
   accept 2862
 
 step Wild Leather Armor
@@ -93,11 +93,11 @@ step Level 47
 step Field Captain Arunnel
   when group 81857
   zone map 1444
-  accept 81857
+  accept 81857 "Feralas Mission III: Defeat Dragonkin"
 
 step Field Captain Arunnel
   zone map 1444
-  accept 81861
+  accept 81861 "Feralas Mission VII: Recover Moonglow Dragonegg"
 
 step To the Top
   tip A repeatable quest: hand it in once, with what it asks for.
@@ -116,91 +116,91 @@ step Find OOX-22/FE!
 step Feralas Mission X: Moonroot
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1444
-  accept 81865
-  complete 81865 @48.4,12.4
+  accept 81865 "Feralas Mission X: Moonroot"
+  complete 81865 "Feralas Mission X: Moonroot" @48.4,12.4
 
 step Feralas Mission VI: Harpy Intelligence
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 81860
-  complete 81860 @48.4,12.4
+  accept 81860 "Feralas Mission VI: Harpy Intelligence"
+  complete 81860 "Feralas Mission VI: Harpy Intelligence" @48.4,12.4
 
 step Feralas Mission X: Moonroot
-  turnin 81865
+  turnin 81865 "Feralas Mission X: Moonroot"
 
 step Feralas Mission V: Cenarion Intelligence
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 81859
-  complete 81859 @48.4,12.4
+  accept 81859 "Feralas Mission V: Cenarion Intelligence"
+  complete 81859 "Feralas Mission V: Cenarion Intelligence" @48.4,12.4
 
 step Feralas Mission VI: Harpy Intelligence
-  turnin 81860
+  turnin 81860 "Feralas Mission VI: Harpy Intelligence"
 
 step Feralas Mission IV: Dragon Intelligence
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 81858
-  complete 81858 @48.4,12.4
+  accept 81858 "Feralas Mission IV: Dragon Intelligence"
+  complete 81858 "Feralas Mission IV: Dragon Intelligence" @48.4,12.4
 
 step Feralas Mission V: Cenarion Intelligence
-  turnin 81859
+  turnin 81859 "Feralas Mission V: Cenarion Intelligence"
 
 step Field Captain Arunnel
   when group 81866
   zone map 1444
-  accept 81866
+  accept 81866 "Feralas Mission XI: Greater Moonstone"
 
 step Field Captain Arunnel
   zone map 1444
-  accept 81867
+  accept 81867 "Feralas Mission XII: Greater Moondragon Scales"
 
 step Feralas Mission IV: Dragon Intelligence
-  turnin 81858
+  turnin 81858 "Feralas Mission IV: Dragon Intelligence"
 
 step Field Captain Arunnel
   when group 81868
   zone map 1444
-  accept 81868
+  accept 81868 "Feralas Mission XIII: Defeat Tyrannikus"
 
 step Field Captain Arunnel
   zone map 1444
-  accept 81874
-  turnin 81874
+  accept 81874 "Feralas Mission XVIII: Rescue Jamniss Treemender"
+  turnin 81874 "Feralas Mission XVIII: Rescue Jamniss Treemender"
 
 step Field Captain Arunnel
-  accept 81873
-  turnin 81873
+  accept 81873 "Feralas Mission XVII: Rescue Nerene Brooksinger"
+  turnin 81873 "Feralas Mission XVII: Rescue Nerene Brooksinger"
 
 step Field Captain Arunnel
-  accept 81872
-  turnin 81872
+  accept 81872 "Feralas Mission XVI: Rescue Mellias Earthtender"
+  turnin 81872 "Feralas Mission XVI: Rescue Mellias Earthtender"
 
 step Field Captain Arunnel
   when group 81871
   zone map 1444
-  accept 81871
+  accept 81871 "Feralas Mission XV: Defeat Slirena"
 
 step Field Captain Arunnel
   when group 81870
   zone map 1444
-  accept 81870
+  accept 81870 "Feralas Mission XIV: Defeat Alondrius"
 
 step Frenzied Whelp
   zone map 1444
   collect 219517 x1 quest 81867.1
 
 step Field Captain Arunnel
-  accept 81864
+  accept 81864 "Feralas Mission IX: Recover Harpy Screed"
 
 step Field Captain Arunnel
-  accept 81863
+  accept 81863 "Feralas Mission VIII: Recover Keeper's Notes"
 
 step Moonglow Dragon Egg
   collect 219520 x1 quest 81861.1
 
 step Field Captain Arunnel
-  accept 81856
+  accept 81856 "Feralas Mission II: Defeat Harpies"
 
 step Field Captain Arunnel
-  accept 81855
+  accept 81855 "Feralas Mission I: Defeat Children of Cenarius"
 
 step Land Walker
   collect 18956 x15 quest 7003.1
@@ -257,37 +257,37 @@ step Tyrannikus
 
 step Field Captain Arunnel
   zone map 1444
-  turnin 81855
-  turnin 81856
-  turnin 81861
-  turnin 81863
-  turnin 81864
-  turnin 81867
+  turnin 81855 "Feralas Mission I: Defeat Children of Cenarius"
+  turnin 81856 "Feralas Mission II: Defeat Harpies"
+  turnin 81861 "Feralas Mission VII: Recover Moonglow Dragonegg"
+  turnin 81863 "Feralas Mission VIII: Recover Keeper's Notes"
+  turnin 81864 "Feralas Mission IX: Recover Harpy Screed"
+  turnin 81867 "Feralas Mission XII: Greater Moondragon Scales"
 
 step Field Captain Arunnel
   when group 81871
   zone map 1444
-  turnin 81871
+  turnin 81871 "Feralas Mission XV: Defeat Slirena"
 
 step Field Captain Arunnel
   when group 81870
   zone map 1444
-  turnin 81870
+  turnin 81870 "Feralas Mission XIV: Defeat Alondrius"
 
 step Field Captain Arunnel
   when group 81857
   zone map 1444
-  turnin 81857
+  turnin 81857 "Feralas Mission III: Defeat Dragonkin"
 
 step Field Captain Arunnel
   when group 81866
   zone map 1444
-  turnin 81866
+  turnin 81866 "Feralas Mission XI: Greater Moonstone"
 
 step Field Captain Arunnel
   when group 81868
   zone map 1444
-  turnin 81868
+  turnin 81868 "Feralas Mission XIII: Defeat Tyrannikus"
 
 step Zorbin Fandazzle
   zone map 1444
